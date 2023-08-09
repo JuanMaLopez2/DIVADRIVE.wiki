@@ -1,10 +1,3 @@
----
-title: "Sprint 1"
-output: 
-  html_document:
-    number_sections: true
----
-
 # Introduction
 ## Purpose
 ## Scope
@@ -17,3 +10,8 @@ output:
 # References
 # Specific Requirements
 ## External interfaces
+## Functions
+## Usability requirements
+## Performance requirements
+## Logical device requirements
+## Design constraints
