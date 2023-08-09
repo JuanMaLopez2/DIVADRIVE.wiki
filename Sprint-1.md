@@ -1,3 +1,10 @@
+---
+title: "Sprint 1"
+output: 
+  html_document:
+    number_sections: true
+---
+
 # Introduction
 ## Purpose
 ## Scope
