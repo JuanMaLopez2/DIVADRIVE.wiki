@@ -1,12 +1,12 @@
-1. Introduction
-1.1 Purpose
-1.2 Scope
-1.3 Product overview
-1.3.1 Product perspective
-1.3.2 Product functions
-1.3.3 User characteristics
-1.3.4 Limitations
-1.4 Definitions
-2. References
-3. Specific Requirements
-3.1 External interfaces
+# Introduction
+## Purpose
+## Scope
+## Product overview
+### Product perspective
+### Product functions
+### User characteristics
+### Limitations
+## Definitions
+# References
+# Specific Requirements
+## External interfaces
