@@ -18,6 +18,9 @@ The app can only be used by women.
 **Django:** Open-source web framework written in Python that simplifies and streamlines the development of complex web applications by providing pre-built components and tools for tasks like database management, URL routing, and user authentication. \
 **Google Maps API:** Is a set of programming interfaces provided by Google that allows developers to integrate dynamic mapping and geolocation features into their applications. This API enables applications to display maps, calculate routes, and offer location-based services using Google's extensive mapping and geographic data.
 # 2. References
+Among the problems that will be solved by the initiative are mainly included: the difficulty of transport late at night, the safety for the ladies when transporting, the reliability and time.
+Due to the high levels of violence that are registered in the area of the Valle de Aburra towards women in the different transport platforms, it is intended to help reduce all these indices, such as physical and verbal aggression and violations of women. from the area.
+Presumed femicides: during the year 2020, 2,020 homicides were registered in Antioquia. Of these cases, 151 corresponded to women, which represents 7% of the total; 22 of these homicides were classified by the National Police as femicides.
 # 3. Specific Requirements
 ## 3.1 External interfaces
 ## 3.2 Functions
