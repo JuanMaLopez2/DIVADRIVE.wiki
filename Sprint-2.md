@@ -1,6 +1,6 @@
 # 1.Architecture and data
 ## 1.1 Deployment diagram
-![](https://miro.com/app/board/uXjVMlobrc4=/?share_link_id=721319449281)
+[![](https://miro.com/app/board/uXjVMlobrc4=/?share_link_id=721319449281)](https://miro.com/app/board/uXjVMlobrc4=/?share_link_id=721319449281)
 ## 1.2 Component diagram
 ## 1.3 Data Model
 # 2. Mockups
