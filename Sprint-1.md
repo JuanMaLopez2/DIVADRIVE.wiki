@@ -12,7 +12,7 @@ Generate jobs while making a safe environment for women that have the need of tr
 ### 1.3.1 Product perspective
 The web app will use the Google Maps API to display the routes used and show the driver's and passenger's location, while the Django backend will manage ride requests, driver assignments, payment processing, and store the user's information. 
 ### 1.3.2 Product functions
-The major system capabilities of the ride-sharing platform include user registration, ride booking, real-time tracking, secure payments, driver management. The system operates within the conditions and constraints of gender exclusivity, data privacy, legal compliance, and technical dependencies. Meeting these conditions and addressing these constraints is essential for the successful implementation and operation of the platform.
+> The major system capabilities of the ride-sharing platform include user registration, ride booking, real-time tracking, secure payments, driver management. > The system operates within the conditions and constraints of gender exclusivity, data privacy, legal compliance, and technical dependencies. > Meeting these conditions and addressing these constraints is essential for the successful implementation and operation of the platform.
 ### 1.3.3 User characteristics
 The intended group of users for the platform are women passengers and women drivers. The platform is specifically tailored to cater to the unique needs and concerns of these users, emphasizing on their safety.
 ### 1.3.3 Limitations
