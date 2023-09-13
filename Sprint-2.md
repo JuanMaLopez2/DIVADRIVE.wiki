@@ -9,5 +9,5 @@
 # 3. Repository
 [[https://github.com/JuanMaLopez2/DIVADRIVE]]
 # 4. Video
-[DIVADRIVE](https://youtu.be/-BC0kUte-2E)
+[DIVADRIVE VIDEO](https://youtu.be/-BC0kUte-2E)
 # 5. Project management
