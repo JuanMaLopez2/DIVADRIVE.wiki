@@ -22,19 +22,33 @@ Among the problems that will be solved by the initiative are mainly included: th
 Due to the high levels of violence that are registered in the area of the Valle de Aburra towards women in the different transport platforms, it is intended to help reduce all these indices, such as physical and verbal aggression and violations of women. from the area.
 Presumed femicides: during the year 2020, 2,020 homicides were registered in Antioquia. Of these cases, 151 corresponded to women, which represents 7% of the total; 22 of these homicides were classified by the National Police as femicides.
 # 3. Specific Requirements
+
 ## 3.1 External interfaces
+
 *a) Name: Google maps Api
+
 *b) Description: visualization of the map and the design of routes.
+
 *c) Source/Destination: Output routes.
+
 *d) Valid Range/Tolerance: //
+
 *e) Units of Measure: N/A
+
 *f) Timing: less than a second
+
 *g) Relationships: N/A
+
 *h) Screen Formats/Organization: N/A
+
 *i) Window Formats/Organization: Within the app's main interface, accessible from the trip menu.
+
 *j) Data Formats: a json archive.
+
 *k) Command Formats: N/A
+
 *l) End Messages: N/A
+
 ## 3.2 Functions
 Accept User Registration
 Log In/Log Out
