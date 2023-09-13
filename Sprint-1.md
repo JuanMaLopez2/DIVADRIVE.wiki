@@ -50,41 +50,41 @@ Presumed femicides: during the year 2020, 2,020 homicides were registered in Ant
 * l) End Messages: N/A
 
 ## 3.2 Functions
-Accept User Registration
-Log In/Log Out
-Create a trip Request
-View trip Status
-Accept/Decline trip Request
-Confirm trip Completion
-Request to join Divadrive as a driver
-Confirm trip
-Cancel trip
-Rate users
-View user history
-Notifications for new trip requests (drivers)
-Manage account settings
-Contact support
-Provide feedback
-Search for locations on the map
-Estimate trip time
-Display map with route for trip
+* Accept User Registration
+* Log In/Log Out
+* Create a trip Request
+* View trip Status
+* Accept/Decline trip Request
+* Confirm trip Completion
+* Request to join Divadrive as a driver
+* Confirm trip
+* Cancel trip
+* Rate users
+* View user history
+* Notifications for new trip requests (drivers)
+* Manage account settings
+* Contact support
+* Provide feedback
+* Search for locations on the map
+* Estimate trip time
+* Display map with route for trip
 ## 3.3 Usability requirements
-Users shall be able to create accounts using their email addresses.
-The app shall provide a quick and intuitive search feature for users to locate specific destinations on the map.
-Users shall be able to provide feedback directly from within the app.
-Users shall have the ability to easily switch between interfaces.
-The app shall provide clear, concise, and user-friendly error messages in cases of failed actions, emphasizing solutions and necessary steps to rectify the situation.
+* Users shall be able to create accounts using their email addresses.
+* The app shall provide a quick and intuitive search feature for users to locate specific destinations on the map.
+* Users shall be able to provide feedback directly from within the app.
+* Users shall have the ability to easily switch between interfaces.
+* The app shall provide clear, concise, and user-friendly error messages in cases of failed actions, emphasizing solutions and necessary steps to rectify the situation.
 ## 3.4 Performance requirements
-login takes less than 10 seconds
-facial recognition takes less than 5 seconds
-the trip request is sent in less than 2 seconds
-messages sent between driver and passenger take less than 0.5 seconds to be sent
-the response to a ride request takes less than 1 minute
+* login takes less than 10 seconds
+* facial recognition takes less than 5 seconds
+* the trip request is sent in less than 2 seconds
+* messages sent between driver and passenger take less than 0.5 seconds to be sent
+* the response to a ride request takes less than 1 minute
 ## 3.5 Logical device requirements
-The payment history of each user will be saved
-The travel history of each user will be saved
-Save the payment information (credit / debit card) of each user
-Personal information of each user
-recurring destinations
+* The payment history of each user will be saved
+* The travel history of each user will be saved
+* Save the payment information (credit / debit card) of each user
+* Personal information of each user
+* recurring destinations
 ## 3.6 Design constraints
-the design is limited or conditioned for the exclusive use of women.
+* the design is limited or conditioned for the exclusive use of women.
