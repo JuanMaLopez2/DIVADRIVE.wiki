@@ -2,7 +2,12 @@
 ## 1.1 Purpose
 Generate jobs while making a safe environment for women that have the need of transporting thought the city.
 ## 1.2 Scope
-The software product to be produced is a ride-sharing platform tailored exclusively for women. This platform, DivaDrive will operate as a mobile application for passengers and drivers. It will serve as a platform connecting women passengers with women drivers. Passengers will be able to request rides through the web app, specify their pickup and drop-off locations, and track the driver's location in real-time. Drivers will receive ride requests, navigate to the passenger's location, and provide safe and comfortable transportation. We will create a safer and more comfortable ride-sharing experience for women passengers. By exclusively connecting them with women drivers, the software aims to address safety concerns that some women may have when using conventional ride-sharing services.
+* The software product to be produced is a ride-sharing platform tailored exclusively for women. * This platform, DivaDrive will operate as a mobile application for passengers and drivers. 
+* It will serve as a platform connecting women passengers with women drivers. 
+* Passengers will be able to request rides through the web app, specify their pickup and drop-off locations, and track the driver's location in real-time. 
+* Drivers will receive ride requests, navigate to the passenger's location, and provide safe and comfortable transportation. 
+* We will create a safer and more comfortable ride-sharing experience for women passengers. 
+* By exclusively connecting them with women drivers, the software aims to address safety concerns that some women may have when using conventional ride-sharing services.
 ## 1.3 Product overview
 ### 1.3.1 Product perspective
 The web app will use the Google Maps API to display the routes used and show the driver's and passenger's location, while the Django backend will manage ride requests, driver assignments, payment processing, and store the user's information. 
