@@ -18,8 +18,8 @@ The web app will use the Google Maps API to display the routes used and show the
 ### 1.3.3 User characteristics
 The intended group of users for the platform are women passengers and women drivers. The platform is specifically tailored to cater to the unique needs and concerns of these users, emphasizing on their safety.
 ### 1.3.3 Limitations
-1. Like our biggest competitor (Uber) we share the same legal restriction, because in Colombia it's illegal to use your car with a different use case than the one specified in the car's transit license. \
-1. The web-app has to be connected to the internet in order to be used. \
+1. Like our biggest competitor (Uber) we share the same legal restriction, because in Colombia it's illegal to use your car with a different use case than the one specified in the car's transit license.
+1. The web-app has to be connected to the internet in order to be used.
 1. The app can only be used by women.
 ## 1.4 Definitions
 **Django:** Open-source web framework written in Python that simplifies and streamlines the development of complex web applications by providing pre-built components and tools for tasks like database management, URL routing, and user authentication. \
