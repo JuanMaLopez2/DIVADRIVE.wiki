@@ -1,4 +1,4 @@
-# 1.Architecture and data
+# 1. Architecture and data
 ## 1.1 Deployment diagram
 [[figs/deploymentjpeg.jpeg]]
 ## 1.2 Component diagram
@@ -7,5 +7,7 @@
 [[figs/db.jpeg]]
 # 2. Mockups
 # 3. Repository
+[[https://github.com/JuanMaLopez2/DIVADRIVE]]
 # 4. Video
+[[youtube.com]]
 # 5. Project management
