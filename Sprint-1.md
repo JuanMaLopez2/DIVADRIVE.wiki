@@ -25,29 +25,29 @@ Presumed femicides: during the year 2020, 2,020 homicides were registered in Ant
 
 ## 3.1 External interfaces
 
-*a) Name: Google maps Api
+* a) Name: Google maps Api
 
-*b) Description: visualization of the map and the design of routes.
+* b) Description: visualization of the map and the design of routes.
 
-*c) Source/Destination: Output routes.
+* c) Source/Destination: Output routes.
 
-*d) Valid Range/Tolerance: //
+* d) Valid Range/Tolerance: //
 
-*e) Units of Measure: N/A
+* e) Units of Measure: N/A
 
-*f) Timing: less than a second
+* f) Timing: less than a second
 
-*g) Relationships: N/A
+* g) Relationships: N/A
 
-*h) Screen Formats/Organization: N/A
+* h) Screen Formats/Organization: N/A
 
-*i) Window Formats/Organization: Within the app's main interface, accessible from the trip menu.
+* i) Window Formats/Organization: Within the app's main interface, accessible from the trip menu.
 
-*j) Data Formats: a json archive.
+* j) Data Formats: a json archive.
 
-*k) Command Formats: N/A
+* k) Command Formats: N/A
 
-*l) End Messages: N/A
+* l) End Messages: N/A
 
 ## 3.2 Functions
 Accept User Registration
