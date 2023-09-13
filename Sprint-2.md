@@ -1,7 +1,10 @@
 # 1.Architecture and data
 ## 1.1 Deployment diagram
+[[figs/deploymentjpeg.jpeg]]
 ## 1.2 Component diagram
+[[figs/component.jpeg]]
 ## 1.3 Data Model
+[[figs/db.jpeg]]
 # 2. Mockups
 # 3. Repository
 # 4. Video
