@@ -6,6 +6,8 @@
 ## 1.3 Data Model
 [[figs/db.jpeg]]
 # 2. Mockups
+[[figs/mockup_1.jpg]]
+[[figs/mockup_2.jpg]]
 # 3. Repository
 [[https://github.com/JuanMaLopez2/DIVADRIVE]]
 # 4. Video
