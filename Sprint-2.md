@@ -4,7 +4,7 @@
 ## 1.2 Component diagram
 [[figs/component.jpeg]]
 ## 1.3 Data Model
-[[figs/db.jpeg]]
+[[figs/class.jpeg]]
 # 2. Mockups
 [[figs/mockup_1.jpg]]
 [[figs/mockup_2.jpg]]
