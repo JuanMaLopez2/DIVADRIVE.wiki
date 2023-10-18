@@ -1,7 +1,10 @@
-# 1. Architecture & Data
-## 1.1 Deployment Diagram
-## 1.2 Component Diagram
+# 1. Architecture and data
+## 1.1 Deployment diagram
+[[figs/deployment.jpeg]]
+## 1.2 Component diagram
+[[figs/component.jpeg]]
 ## 1.3 Data Model
+[[figs/db.jpeg]]
 # 2. Corporate image
 # 3. Repository
 [[https://github.com/JuanMaLopez2/DIVADRIVE]]
