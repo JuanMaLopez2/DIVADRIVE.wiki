@@ -12,6 +12,8 @@
 [DIVADRIVE VIDEO](https://youtu.be/-BC0kUte-2E)
 # 5. Project Management
 ## 5.1 Backlog
+[[https://github.com/users/JuanMaLopez2/projects/1]]
 ## 5.2 Weekly Meetings
+[[https://github.com/JuanMaLopez2/DIVADRIVE/wiki/Weekly]]
 ## 5.3 Retrospective
 # 6. Sprint Review
