@@ -16,7 +16,12 @@
 ## 5.2 Weekly Meetings
 [[https://github.com/JuanMaLopez2/DIVADRIVE/wiki/Weekly]]
 ## 5.3 Retrospective
+# What should we continue doing (best practices)?What should we continue doing (best practices)?
+
 An important advance was made in the application, especially in the frontend part, modifications were made to the data validation process and functions were implemented.
 For the next sprint, the requirements of each member will be completed, so the application should be fully functional. The facial recognition system will be carried out and implemented within the application, both in the registration and logging process.
+
+# What should we stop doing (process problems and bottlenecks)?
+
 We had certain problems with validations in login and registration, we should delve deeper into these concepts and thus improve both ourselves and the application.
 # 6. Sprint Review
