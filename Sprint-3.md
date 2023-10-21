@@ -9,7 +9,7 @@
 # 3. Repository
 [[https://github.com/JuanMaLopez2/DIVADRIVE]]
 # 4. Video
-[DIVADRIVE VIDEO](https://youtu.be/-BC0kUte-2E)
+[DIVADRIVE VIDEO](https://www.youtube.com/watch?v=1AhgdaQxhUI)
 # 5. Project Management
 ## 5.1 Backlog
 [[https://github.com/users/JuanMaLopez2/projects/1]]
