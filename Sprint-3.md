@@ -6,6 +6,7 @@
 ## 1.3 Data Model
 [[figs/class.jpeg]]
 # 2. Corporate image
+
 # 3. Repository
 [[https://github.com/JuanMaLopez2/DIVADRIVE]]
 # 4. Video
