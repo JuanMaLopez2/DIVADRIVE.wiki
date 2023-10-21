@@ -6,7 +6,7 @@
 ## 1.3 Data Model
 [[figs/class.jpeg]]
 # 2. Corporate image
-[DivaDrive_Logo]((https://drive.google.com/drive/folders/1T27jmHEBF7S7dcgstqLb2KXVxt-Crdui))
+https://drive.google.com/drive/folders/1T27jmHEBF7S7dcgstqLb2KXVxt-Crdui
 # 3. Repository
 [[https://github.com/JuanMaLopez2/DIVADRIVE]]
 # 4. Video
