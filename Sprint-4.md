@@ -23,6 +23,7 @@
 # 3. System design
 
 ## 3.1 Logic View
+[[figs/logicView.JPG]]
 ## 3.2 Data Model
 [[figs/class.jpeg]]
 ## 3.3 Implementation View
