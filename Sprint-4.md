@@ -41,3 +41,15 @@
 
 # 6. Repository
 [[https://github.com/JuanMaLopez2/DIVADRIVE]]
+
+# 7. Video
+[DIVADRIVE VIDEO](https://www.youtube.com/watch?v=1AhgdaQxhUI)
+
+# 8. Project management
+## 8.1 Backlog
+[[https://github.com/users/JuanMaLopez2/projects/1]]
+## 8.2 Weekly meetings
+[[https://github.com/JuanMaLopez2/DIVADRIVE/wiki/Weekly]]
+## 8.3 Retrospective
+
+# 9. Sprint review
