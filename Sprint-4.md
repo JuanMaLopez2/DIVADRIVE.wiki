@@ -1,7 +1,7 @@
 # 1. Project Requirements
 | Requirement identifier | Requirement | Developed (yes/no) |
 |---|---|---|
-| FR01 | Photo Requirement for Drivers and Passengers | No |
+| FR01 | Photo Requirement for Drivers and Passengers | Yes |
 | FR02 | Previous Trip Records Display | No |
 | FR03 | Google Maps API for map visualization and route design | Yes |
 | FR04 | User Authentication for App Access | Yes |
@@ -14,7 +14,7 @@
 | FR11 | FAQ Implementation with User Interaction | Yes |
 | FR12 | UI/UX Design Improvement | Yes |
 | FR13 | Concise Facial Recognition Login | No |
-| FR14 | User Credential Validation in Registration | No |
+| FR14 | User Credential Validation in Registration | Yes |
 | FR15 | Diverse Payment Methods for Transportation Services | No |
 | FR16 | User Rating and Feedback for Drivers and Travel Experience | No |
 
@@ -32,11 +32,12 @@
 [[figs/deployment.jpeg]]
 
 # 4. Usability analysis
-| Comment/Observation | Possible improvement action | Improvement implementation (yes/no) |
-|---|---|---|
-|   |   |   |
-|   |   |   |
-|   |   |   |
+| Comment/Observation | Possible Improvement Action | Improvement Implementation (Yes/No) |
+|----------------------|-----------------------------|-------------------------------------|
+| Be correctly deployed | Acquire a domain to enable SSL certification for proper map display. | No |
+| Camera usage | Implement facial recognition through the device camera. | No |
+| Improve UI/UX | Redesign the UI to enhance user attraction and usability. | Yes |
+| Users chat | Integrate a chat page for communication between drivers and passengers. | No |
 
 # 5. Future work
 
