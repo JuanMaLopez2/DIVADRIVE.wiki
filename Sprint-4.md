@@ -13,7 +13,7 @@
 | FR10 | FAQ Implementation | Yes |
 | FR11 | FAQ Implementation with User Interaction | Yes |
 | FR12 | UI/UX Design Improvement | Yes |
-| FR13 | Concise Facial Recognition Login | No |
+| FR13 | Concise Facial Recognition Login | Yes |
 | FR14 | User Credential Validation in Registration | Yes |
 | FR15 | Diverse Payment Methods for Transportation Services | No |
 | FR16 | User Rating and Feedback for Drivers and Travel Experience | No |
