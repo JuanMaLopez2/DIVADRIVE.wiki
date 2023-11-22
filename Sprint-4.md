@@ -19,7 +19,7 @@
 | FR16 | User Rating and Feedback for Drivers and Travel Experience | No |
 
 # 2. Poster
-[[figs/Infografia_Diva_Drive.png]]
+
 # 3. System design
 
 ## 3.1 Logic View
