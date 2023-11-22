@@ -19,7 +19,7 @@
 | FR16 | User Rating and Feedback for Drivers and Travel Experience | No |
 
 # 2. Poster
-![](https://drive.google.com/file/d/1Hk8bXkbB9p7x2xHYvmCGBfFL_7mGl35Y/view?usp=drive_link)
+![](https://drive.google.com/file/d/1Hk8bXkbB9p7x2xHYvmCGBfFL_7mGl35Y/view?usp=sharing)
 # 3. System design
 
 ## 3.1 Logic View
