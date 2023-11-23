@@ -40,6 +40,11 @@
 | Users chat | Integrate a chat page for communication between drivers and passengers. | No |
 
 # 5. Future work
+- Implement a panic button that can quickly connect users to emergency services.
+- Integrate real-time location sharing with trusted contacts.
+- Add a secure messaging system for communication between drivers and users within the app.
+- Allow users to schedule rides in advance, making it convenient for planned events or regular commutes.
+- Allow users to customize their ride experience, such as choosing the type of music or setting the temperature in the car.
 
 # 6. Repository
 [[https://github.com/JuanMaLopez2/DIVADRIVE]]
@@ -53,5 +58,35 @@
 ## 8.2 Weekly meetings
 [[https://github.com/JuanMaLopez2/DIVADRIVE/wiki/Weekly]]
 ## 8.3 Retrospective
+## What went well:
+
+1. **Facial Recognition System Development:**
+   - Acknowledge the successful development of the facial recognition system.
+   - Identify specific achievements, milestones, or positive feedback received during this aspect of the sprint.
+
+2. **Password Recovery System:**
+   - Highlight the successful implementation of the password recovery system.
+   - Note any positive user experiences or feedback related to the password recovery functionality.
+
+## What didn't go so well:
+
+1. **Driver View Implementation:**
+   - Acknowledge the failure to implement a separate view for drivers.
+   - Explore the reasons behind this failure, such as technical challenges, resource constraints, or miscommunication.
+
+## What we learned:
+
+1. **Communication Breakdown:**
+   - Reflect on any communication issues that may have contributed to the failure to implement the driver view.
+   - Discuss ways to improve communication within the team, such as regular meetings, clear documentation, or utilizing collaboration tools.
+
+2. **Prioritization and Resource Allocation:**
+   - Consider whether there were challenges in prioritizing tasks and allocating resources effectively.
+   - Discuss strategies for better planning and resource management in future sprints.
+
+3. **Technical Challenges:**
+   - Identify specific technical challenges faced during the sprint.
+   - Discuss how the team can proactively address technical hurdles in upcoming sprints, possibly through additional training, research, or collaboration.
+
 
 # 9. Sprint review
